@@ -1,0 +1,12 @@
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppAction.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppReducer.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppSession.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppState.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ContentView.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/DAWAppMain.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/EngineBridge.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/LauncherView.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectFileStore.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectSessionState.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectTemplate.swift
+/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/Store.swift

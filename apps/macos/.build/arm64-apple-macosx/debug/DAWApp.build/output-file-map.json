@@ -1,0 +1,89 @@
+{
+  "": {
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/master.swiftdeps"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppAction.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppReducer.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppSession.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppState.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ContentView.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/DAWAppMain.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/EngineBridge.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/LauncherView.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectFileStore.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectSessionState.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectTemplate.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/Store.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.dia"
+  }
+}

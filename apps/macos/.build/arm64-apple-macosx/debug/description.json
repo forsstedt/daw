@@ -1,0 +1,1001 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.xctest/Contents/MacOS/DAWAppPackageTests",
+      "packagePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos",
+      "productName" : "DAWAppPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.DAWApp-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/sources",
+      "importPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppAction.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppReducer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/DAWAppMain.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/EngineBridge.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/LauncherView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectFileStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectSessionState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectTemplate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/Store.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "DAWApp",
+      "moduleOutputPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWApp.swiftmodule",
+      "objects" : [
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "DAWApp_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppAction.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppReducer.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppSession.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppState.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ContentView.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/DAWAppMain.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/EngineBridge.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/LauncherView.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectFileStore.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectSessionState.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectTemplate.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/Store.swift"
+      ],
+      "tempsPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DAWAppPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/sources",
+      "importPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWAppTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "DAWAppPackageTests",
+      "moduleOutputPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWAppPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/include/DAWAppPackageTests-Swift.h",
+        "-color-diagnostics",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWAppPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DAWAppTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/sources",
+      "importPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/AppReducerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/EngineBridgeTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectFileStoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectSessionStateTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectTemplateTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "DAWAppTests",
+      "moduleOutputPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWAppTests.swiftmodule",
+      "objects" : [
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.swift.o",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macos"
+      ],
+      "outputFileMapPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules/DAWAppTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/AppReducerTests.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/EngineBridgeTests.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectFileStoreTests.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectSessionStateTests.swift",
+        "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectTemplateTests.swift"
+      ],
+      "tempsPath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "DAWApp" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "DAWApp",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppAction.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppReducer.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppSession.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppState.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ContentView.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/DAWAppMain.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/EngineBridge.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/LauncherView.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectFileStore.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectSessionState.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectTemplate.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/Store.swift",
+      "-I",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "DAWApp_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "DAWAppPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "DAWAppPackageTests",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/include/DAWAppPackageTests-Swift.h",
+      "-color-diagnostics",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "DAWAppTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "DAWAppTests",
+      "-package-name",
+      "macos",
+      "-c",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/AppReducerTests.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/EngineBridgeTests.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectFileStoreTests.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectSessionStateTests.swift",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectTemplateTests.swift",
+      "-I",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macos",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "DAWApp" : [
+
+    ],
+    "DAWAppPackageTests" : [
+      "DAWAppTests",
+      "DAWApp"
+    ],
+    "DAWAppTests" : [
+      "DAWApp"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp-entitlement.plist"
+    },
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppAction.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppReducer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppSession.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/DAWAppMain.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/EngineBridge.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/LauncherView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectFileStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectSessionState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/ProjectTemplate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Sources/DAWApp/Store.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/sources"
+    },
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.product/Objects.LinkFileList"
+    },
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/sources"
+    },
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppAction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppReducer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppSession.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/DAWAppMain.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/EngineBridge.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/LauncherView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectFileStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectSessionState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/ProjectTemplate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWApp.build/Store.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/AppReducerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/EngineBridgeTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectFileStoreTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectSessionStateTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectTemplateTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/sources"
+    },
+    "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

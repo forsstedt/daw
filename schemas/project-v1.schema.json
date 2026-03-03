@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://daw.dev/schemas/project-v1.schema.json",
+  "title": "DAW Project v1",
+  "type": "object",
+  "required": [
+    "format_version",
+    "name",
+    "sample_rate",
+    "tempo_bpm",
+    "tracks",
+    "buses",
+    "routes"
+  ],
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sample_rate": {
+      "type": "integer",
+      "minimum": 8000,
+      "maximum": 384000
+    },
+    "tempo_bpm": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "tracks": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/track" }
+    },
+    "buses": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/bus" }
+    },
+    "routes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/route" }
+    }
+  },
+  "$defs": {
+    "track": {
+      "type": "object",
+      "required": ["id", "name", "kind", "clips", "plugins", "automation"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "kind": { "enum": ["audio", "midi", "aux"] },
+        "clips": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/clip" }
+        },
+        "plugins": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/plugin" }
+        },
+        "automation": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/automation_target" }
+        }
+      }
+    },
+    "clip": {
+      "type": "object",
+      "required": ["id", "kind", "start_samples", "duration_samples", "source"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "enum": ["audio", "midi"] },
+        "start_samples": { "type": "integer", "minimum": 0 },
+        "duration_samples": { "type": "integer", "minimum": 1 },
+        "source": { "type": "string" }
+      }
+    },
+    "plugin": {
+      "type": "object",
+      "required": ["id", "manufacturer", "version", "plugin_type"],
+      "properties": {
+        "id": { "type": "string" },
+        "manufacturer": { "type": "string" },
+        "version": { "type": "string" },
+        "plugin_type": { "enum": ["auv2", "auv3", "vst3"] },
+        "state_blob_path": { "type": ["string", "null"] }
+      }
+    },
+    "automation_target": {
+      "type": "object",
+      "required": ["param_id", "lane"],
+      "properties": {
+        "param_id": { "type": "string" },
+        "lane": {
+          "type": "object",
+          "required": ["points"],
+          "properties": {
+            "points": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["sample_time", "value", "curve"],
+                "properties": {
+                  "sample_time": { "type": "integer", "minimum": 0 },
+                  "value": { "type": "number" },
+                  "curve": { "enum": ["step", "linear"] }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "bus": {
+      "type": "object",
+      "required": ["id", "name", "channels"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "channels": { "type": "integer", "minimum": 1, "maximum": 16 }
+      }
+    },
+    "route": {
+      "type": "object",
+      "required": ["source_id", "destination_id", "gain_db"],
+      "properties": {
+        "source_id": { "type": "string" },
+        "destination_id": { "type": "string" },
+        "gain_db": { "type": "number" }
+      }
+    }
+  }
+}

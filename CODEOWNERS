@@ -1,0 +1,4 @@
+* @daw-core-maintainers
+/crates/audio_core/ @daw-audio-team
+/crates/plugin_host/ @daw-plugin-team
+/apps/macos/ @daw-ui-team

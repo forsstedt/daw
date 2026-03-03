@@ -1,0 +1,7 @@
+/target
+apps/macos/.build
+DerivedData/
+.DS_Store
+/build
+*.xcworkspace
+*.xcodeproj/project.xcworkspace/

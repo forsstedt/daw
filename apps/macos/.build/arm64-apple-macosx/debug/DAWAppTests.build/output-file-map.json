@@ -1,0 +1,40 @@
+{
+  "": {
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/master.swiftdeps"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/AppReducerTests.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/AppReducerTests.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/EngineBridgeTests.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/EngineBridgeTests.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectFileStoreTests.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectFileStoreTests.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectSessionStateTests.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectSessionStateTests.dia"
+  },
+  "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/Tests/DAWAppTests/ProjectTemplateTests.swift": {
+    "dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.d",
+    "object": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.swift.o",
+    "swiftmodule": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.swiftdeps",
+    "diagnostics": "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppTests.build/ProjectTemplateTests.dia"
+  }
+}

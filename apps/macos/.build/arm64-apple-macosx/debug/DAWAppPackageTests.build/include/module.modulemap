@@ -1,0 +1,3 @@
+module DAWAppPackageTests {
+    header "/Users/martinforsstedt/Documents/Develop/daw/apps/macos/.build/arm64-apple-macosx/debug/DAWAppPackageTests.build/include/DAWAppPackageTests-Swift.h"
+}
