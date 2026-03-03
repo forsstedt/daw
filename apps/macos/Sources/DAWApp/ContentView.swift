@@ -92,16 +92,34 @@ private struct NewProjectSheetView: View {
 private struct ChromeButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.caption.weight(.semibold))
-            .padding(.horizontal, 10)
-            .padding(.vertical, 6)
-            .background(configuration.isPressed ? Color.white.opacity(0.18) : Color.white.opacity(0.1))
-            .clipShape(RoundedRectangle(cornerRadius: 6))
-            .overlay(
-                RoundedRectangle(cornerRadius: 6)
-                    .stroke(Color.white.opacity(0.15), lineWidth: 1)
+            .font(.system(size: 11, weight: .semibold))
+            .padding(.horizontal, 8)
+            .padding(.vertical, 4)
+            .background(
+                ZStack {
+                    if configuration.isPressed {
+                        Color.white.opacity(0.05)
+                    } else {
+                        LinearGradient(
+                            colors: [Color.white.opacity(0.12), Color.white.opacity(0.05)],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                    }
+                }
             )
-            .foregroundStyle(.white)
+            .clipShape(RoundedRectangle(cornerRadius: 4))
+            .overlay(
+                RoundedRectangle(cornerRadius: 4)
+                    .stroke(Color.black.opacity(0.3), lineWidth: 1)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: 4)
+                    .stroke(Color.white.opacity(0.1), lineWidth: 0.5)
+                    .padding(0.5)
+            )
+            .foregroundStyle(.white.opacity(0.9))
+            .shadow(color: .black.opacity(0.2), radius: 1, y: 1)
     }
 }
 
@@ -139,13 +157,7 @@ struct ContentView: View {
             Divider().overlay(Color.white.opacity(0.08))
             bottomEditor
         }
-        .background(
-            LinearGradient(
-                colors: [Color(red: 0.17, green: 0.18, blue: 0.2), Color(red: 0.11, green: 0.12, blue: 0.14)],
-                startPoint: .top,
-                endPoint: .bottom
-            )
-        )
+        .background(Color(red: 0.14, green: 0.14, blue: 0.14))
         .foregroundStyle(.white)
         .frame(minWidth: 1180, minHeight: 760)
         .task {
@@ -219,51 +231,82 @@ struct ContentView: View {
 
             Spacer(minLength: 10)
 
-            HStack(spacing: 8) {
-                Button("Play") {
-                    _ = bridge.send(.play)
-                    store.send(.play)
-                    bridge.processControl()
-                    pumpEvents(maxEvents: 64)
-                }
-                Button("Stop") {
+            HStack(spacing: 4) {
+                Button {
                     _ = bridge.send(.stop)
                     store.send(.stop)
                     bridge.processControl()
                     pumpEvents(maxEvents: 64)
+                } label: {
+                    Image(systemName: "square.fill")
+                        .font(.system(size: 10))
+                        .frame(width: 24, height: 24)
                 }
-                Button("Tick") {
-                    bridge.tick(samples: 128)
+                
+                Button {
+                    _ = bridge.send(.play)
+                    store.send(.play)
+                    bridge.processControl()
                     pumpEvents(maxEvents: 64)
+                } label: {
+                    Image(systemName: "play.fill")
+                        .font(.system(size: 12))
+                        .frame(width: 24, height: 24)
+                }
+                .foregroundStyle(store.state.transportMode == .playing ? Color.green : .white)
+
+                Button {
+                    // Record placeholder
+                } label: {
+                    Image(systemName: "circle.fill")
+                        .font(.system(size: 10))
+                        .frame(width: 24, height: 24)
+                        .foregroundStyle(Color.red.opacity(0.8))
                 }
             }
 
             Spacer(minLength: 12)
 
-            HStack(spacing: 14) {
-                VStack(alignment: .trailing, spacing: 2) {
+            HStack(spacing: 16) {
+                VStack(alignment: .center, spacing: 0) {
                     Text("BAR")
-                        .font(.system(size: 9, weight: .bold))
-                        .foregroundStyle(.white.opacity(0.6))
+                        .font(.system(size: 7, weight: .black))
+                        .foregroundStyle(Color.cyan.opacity(0.5))
                     Text("\(max(1, Int(store.state.samplePosition / 48_000) + 1))")
-                        .font(.system(size: 26, weight: .bold, design: .monospaced))
-                        .foregroundStyle(Color.cyan.opacity(0.95))
+                        .font(.system(size: 20, weight: .medium, design: .monospaced))
+                        .foregroundStyle(Color.cyan)
                 }
-                VStack(alignment: .trailing, spacing: 2) {
-                    Text("SMP")
-                        .font(.system(size: 9, weight: .bold))
-                        .foregroundStyle(.white.opacity(0.6))
-                    Text("\(store.state.samplePosition)")
-                        .font(.system(size: 16, weight: .bold, design: .monospaced))
-                        .foregroundStyle(.white.opacity(0.92))
+                VStack(alignment: .center, spacing: 0) {
+                    Text("BEAT")
+                        .font(.system(size: 7, weight: .black))
+                        .foregroundStyle(Color.cyan.opacity(0.5))
+                    Text("1")
+                        .font(.system(size: 20, weight: .medium, design: .monospaced))
+                        .foregroundStyle(Color.cyan)
+                }
+                VStack(alignment: .center, spacing: 0) {
+                    Text("DIV")
+                        .font(.system(size: 7, weight: .black))
+                        .foregroundStyle(Color.cyan.opacity(0.5))
+                    Text("1")
+                        .font(.system(size: 20, weight: .medium, design: .monospaced))
+                        .foregroundStyle(Color.cyan)
+                }
+                VStack(alignment: .center, spacing: 0) {
+                    Text("TICK")
+                        .font(.system(size: 7, weight: .black))
+                        .foregroundStyle(Color.cyan.opacity(0.5))
+                    Text("001")
+                        .font(.system(size: 20, weight: .medium, design: .monospaced))
+                        .foregroundStyle(Color.cyan)
                 }
             }
-            .padding(.horizontal, 10)
-            .padding(.vertical, 6)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 4)
             .background(
-                RoundedRectangle(cornerRadius: 8)
-                    .fill(Color.black.opacity(0.35))
-                    .overlay(RoundedRectangle(cornerRadius: 8).stroke(Color.cyan.opacity(0.2), lineWidth: 1))
+                RoundedRectangle(cornerRadius: 6)
+                    .fill(Color.black.opacity(0.5))
+                    .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.white.opacity(0.1), lineWidth: 1))
             )
 
             VStack(alignment: .trailing, spacing: 2) {
@@ -276,7 +319,13 @@ struct ContentView: View {
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 10)
-        .background(Color.black.opacity(0.32))
+        .background(
+            LinearGradient(
+                colors: [Color(white: 0.25), Color(white: 0.18)],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+        )
         .buttonStyle(ChromeButtonStyle())
     }
 
@@ -303,30 +352,35 @@ struct ContentView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     ForEach(arrangementTracks) { track in
                         HStack(spacing: 8) {
-                            Circle()
-                                .fill(track.kind == "midi" ? Color.green : Color.cyan)
-                                .frame(width: 7, height: 7)
                             Text(track.name)
-                                .font(.caption.weight(.semibold))
+                                .font(.system(size: 11, weight: .semibold))
                                 .lineLimit(1)
+                                .foregroundStyle(.white.opacity(0.9))
                             Spacer()
-                            HStack(spacing: 4) {
-                                trackMiniButton("M")
-                                trackMiniButton("S")
-                                trackMiniButton("R")
+                            HStack(spacing: 2) {
+                                trackMiniButton("M", isActive: false, activeColor: .orange)
+                                trackMiniButton("S", isActive: false, activeColor: .yellow)
+                                trackMiniButton("R", isActive: false, activeColor: .red)
                             }
                         }
                         .padding(.horizontal, 10)
                         .padding(.vertical, 8)
-                        .background(Color.white.opacity(0.09))
-                        .clipShape(RoundedRectangle(cornerRadius: 7))
+                        .background(
+                            LinearGradient(
+                                colors: [Color.white.opacity(0.08), Color.white.opacity(0.04)],
+                                startPoint: .top,
+                                endPoint: .bottom
+                            )
+                        )
+                        .clipShape(RoundedRectangle(cornerRadius: 4))
+                        .overlay(RoundedRectangle(cornerRadius: 4).stroke(Color.black.opacity(0.2), lineWidth: 1))
                     }
                 }
             }
         }
         .padding(12)
-        .frame(width: 240)
-        .background(Color.black.opacity(0.22))
+        .frame(width: 260)
+        .background(Color(white: 0.2))
     }
 
     private var arrangerCenter: some View {
@@ -382,28 +436,39 @@ struct ContentView: View {
                                     } else {
                                         ForEach(track.clips) { clip in
                                             HStack(spacing: 8) {
-                                                RoundedRectangle(cornerRadius: 6)
-                                                    .fill(colorForTrack(track.kind))
-                                                    .frame(width: clipWidth(clip), height: 24)
-                                                    .overlay(
-                                                        Text(clip.id)
-                                                            .font(.caption2.weight(.bold))
-                                                            .foregroundStyle(.white)
-                                                            .padding(.horizontal, 6),
-                                                        alignment: .leading
-                                                    )
+                                                ZStack(alignment: .leading) {
+                                                    RoundedRectangle(cornerRadius: 4)
+                                                        .fill(
+                                                            LinearGradient(
+                                                                colors: [colorForTrack(track.kind).opacity(0.9), colorForTrack(track.kind).opacity(0.7)],
+                                                                startPoint: .top,
+                                                                endPoint: .bottom
+                                                            )
+                                                        )
+                                                        .frame(width: clipWidth(clip), height: 32)
+                                                        .overlay(
+                                                            RoundedRectangle(cornerRadius: 4)
+                                                                .stroke(Color.black.opacity(0.3), lineWidth: 1)
+                                                        )
+                                                        .overlay(
+                                                            RoundedRectangle(cornerRadius: 4)
+                                                                .stroke(Color.white.opacity(0.2), lineWidth: 0.5)
+                                                                .padding(0.5)
+                                                        )
+                                                    
+                                                    Text(clip.id)
+                                                        .font(.system(size: 10, weight: .bold))
+                                                        .foregroundStyle(.black.opacity(0.6))
+                                                        .padding(.horizontal, 6)
+                                                }
 
-                                                Button("Move") {
-                                                    moveClip(trackID: track.id, clipID: clip.id, startSamples: clip.startSamples + 48_000)
+                                                HStack(spacing: 4) {
+                                                    Button { moveClip(trackID: track.id, clipID: clip.id, startSamples: clip.startSamples + 48_000) } label: { Image(systemName: "arrow.right") }
+                                                    Button { trimClip(trackID: track.id, clipID: clip.id, durationSamples: 24_000) } label: { Image(systemName: "scissors") }
+                                                    Button { deleteClip(trackID: track.id, clipID: clip.id) } label: { Image(systemName: "trash") }
                                                 }
-                                                Button("Trim") {
-                                                    trimClip(trackID: track.id, clipID: clip.id, durationSamples: 24_000)
-                                                }
-                                                Button("Delete") {
-                                                    deleteClip(trackID: track.id, clipID: clip.id)
-                                                }
+                                                .buttonStyle(ChromeButtonStyle())
                                             }
-                                            .buttonStyle(ChromeButtonStyle())
                                         }
                                     }
                                 }
@@ -422,93 +487,167 @@ struct ContentView: View {
     }
 
     private var inspectorPane: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 12) {
             Text("Inspector")
-                .font(.headline)
+                .font(.system(size: 13, weight: .bold))
+                .foregroundStyle(.white.opacity(0.8))
+            
+            VStack(spacing: 1) {
+                inspectorSlot("Channel EQ")
+                inspectorSlot("Compressor")
+                inspectorSlot("Space Designer", color: .blue)
+                inspectorSlot("Delay Designer", color: .blue)
+                inspectorSlot(nil)
+                inspectorSlot(nil)
+            }
+            .background(Color.black.opacity(0.2))
+            .clipShape(RoundedRectangle(cornerRadius: 4))
 
-            Text("Mode: \(bridge.modeDescription)")
-                .font(.caption)
-                .foregroundStyle(.white.opacity(0.85))
-
-            Text("Last event")
-                .font(.caption.weight(.semibold))
-                .foregroundStyle(.white.opacity(0.75))
-
-            Text(bridgeEvent)
-                .font(.caption2)
-                .lineLimit(5)
-                .foregroundStyle(.white.opacity(0.7))
-                .padding(8)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(Color.black.opacity(0.2))
-                .clipShape(RoundedRectangle(cornerRadius: 7))
+            VStack(alignment: .leading, spacing: 6) {
+                Text("Engine Status")
+                    .font(.system(size: 10, weight: .bold))
+                    .foregroundStyle(.white.opacity(0.5))
+                
+                Text(bridgeEvent)
+                    .font(.system(size: 9, design: .monospaced))
+                    .lineLimit(4)
+                    .foregroundStyle(.cyan.opacity(0.8))
+                    .padding(8)
+                    .frame(maxWidth: .infinity, alignment: .topLeading)
+                    .background(Color.black.opacity(0.4))
+                    .clipShape(RoundedRectangle(cornerRadius: 4))
+            }
+            .padding(.top, 12)
 
             Spacer()
         }
         .padding(12)
         .frame(width: 250)
-        .background(Color.black.opacity(0.2))
+        .background(Color(white: 0.18))
+    }
+
+    @ViewBuilder
+    private func inspectorSlot(_ title: String?, color: Color = .cyan) -> some View {
+        HStack {
+            if let title {
+                Text(title)
+                    .font(.system(size: 10, weight: .medium))
+                    .foregroundStyle(color.opacity(0.9))
+            } else {
+                Spacer()
+            }
+        }
+        .frame(height: 18)
+        .frame(maxWidth: .infinity)
+        .padding(.horizontal, 6)
+        .background(title != nil ? color.opacity(0.12) : Color.white.opacity(0.03))
+        .overlay(Rectangle().stroke(Color.black.opacity(0.2), lineWidth: 0.5))
     }
 
     private var bottomEditor: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 0) {
             HStack {
-                Text("Editor")
-                    .font(.headline)
+                Text("Piano Roll")
+                    .font(.system(size: 13, weight: .bold))
                 Spacer()
-                Text("Logic-inspired preview lane")
-                    .font(.caption)
-                    .foregroundStyle(.white.opacity(0.65))
+                HStack(spacing: 8) {
+                    Text("Snap: Smart")
+                    Text("Drag: Overlap")
+                }
+                .font(.system(size: 10))
+                .foregroundStyle(.white.opacity(0.6))
             }
+            .padding(.horizontal, 12)
+            .padding(.vertical, 8)
+            .background(Color.white.opacity(0.03))
 
-            RoundedRectangle(cornerRadius: 8)
-                .fill(Color.black.opacity(0.28))
-                .overlay(
-                    HStack(spacing: 12) {
-                        ForEach(0..<12, id: \.self) { i in
-                            Capsule()
-                                .fill(Color.cyan.opacity(i.isMultiple(of: 2) ? 0.35 : 0.15))
-                                .frame(width: 24, height: CGFloat(30 + (i % 6) * 8))
+            ScrollView([.horizontal, .vertical]) {
+                ZStack(alignment: .topLeading) {
+                    // Piano keys gutter
+                    VStack(spacing: 1) {
+                        ForEach(0..<24, id: \.self) { _ in
+                            Rectangle()
+                                .fill(Color(white: 0.25))
+                                .frame(width: 40, height: 12)
+                                .overlay(Rectangle().stroke(Color.black.opacity(0.3), lineWidth: 0.5))
                         }
                     }
-                    .padding(12)
-                )
-                .frame(height: 140)
+                    
+                    // Grid
+                    VStack(spacing: 1) {
+                        ForEach(0..<24, id: \.self) { i in
+                            HStack(spacing: 1) {
+                                ForEach(0..<32, id: \.self) { j in
+                                    Rectangle()
+                                        .fill(i % 2 == 0 ? Color.black.opacity(0.1) : Color.black.opacity(0.15))
+                                        .frame(width: 30, height: 12)
+                                }
+                            }
+                        }
+                    }
+                    .padding(.leading, 41)
+                }
+            }
         }
-        .padding(12)
-        .background(Color.black.opacity(0.22))
+        .frame(height: 220)
+        .background(Color(white: 0.16))
     }
 
     private var arrangerRuler: some View {
         HStack(spacing: 0) {
-            ForEach(1...16, id: \.self) { bar in
+            ForEach(1...32, id: \.self) { bar in
                 VStack(alignment: .leading, spacing: 0) {
-                    Text("\(bar)")
-                        .font(.system(size: 10, weight: .semibold, design: .monospaced))
-                        .foregroundStyle(.white.opacity(0.75))
-                        .padding(.leading, 4)
-                    Rectangle()
-                        .fill(Color.white.opacity(bar.isMultiple(of: 4) ? 0.22 : 0.12))
-                        .frame(height: 1)
+                    HStack(alignment: .bottom, spacing: 0) {
+                        Text("\(bar)")
+                            .font(.system(size: 9, weight: .bold, design: .monospaced))
+                            .foregroundStyle(.white.opacity(0.8))
+                            .padding(.leading, 2)
+                        Spacer()
+                    }
+                    .frame(height: 12)
+                    
+                    HStack(spacing: 0) {
+                        Rectangle()
+                            .fill(Color.white.opacity(0.3))
+                            .frame(width: 1, height: 8)
+                        ForEach(0..<3) { _ in
+                            Spacer()
+                            Rectangle()
+                                .fill(Color.white.opacity(0.15))
+                                .frame(width: 1, height: 4)
+                        }
+                        Spacer()
+                    }
                 }
-                .frame(width: 52, alignment: .leading)
+                .frame(width: 60)
             }
-            Spacer(minLength: 0)
         }
-        .padding(.horizontal, 4)
-        .padding(.vertical, 4)
-        .background(Color.black.opacity(0.2))
-        .clipShape(RoundedRectangle(cornerRadius: 6))
+        .background(Color.black.opacity(0.3))
+        .border(Color.white.opacity(0.05), width: 0.5)
     }
 
     @ViewBuilder
-    private func trackMiniButton(_ label: String) -> some View {
+    private func trackMiniButton(_ label: String, isActive: Bool, activeColor: Color) -> some View {
         Text(label)
-            .font(.system(size: 9, weight: .bold, design: .monospaced))
-            .foregroundStyle(.white.opacity(0.85))
-            .frame(width: 16, height: 14)
-            .background(Color.black.opacity(0.35))
-            .clipShape(RoundedRectangle(cornerRadius: 3))
+            .font(.system(size: 9, weight: .black))
+            .foregroundStyle(isActive ? .black : .white.opacity(0.5))
+            .frame(width: 18, height: 18)
+            .background(
+                ZStack {
+                    if isActive {
+                        activeColor
+                    } else {
+                        LinearGradient(
+                            colors: [Color.white.opacity(0.1), Color.black.opacity(0.2)],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                    }
+                }
+            )
+            .clipShape(Circle())
+            .overlay(Circle().stroke(Color.black.opacity(0.4), lineWidth: 0.5))
+            .overlay(Circle().stroke(Color.white.opacity(0.1), lineWidth: 0.5).padding(0.5))
     }
 
     private func clipWidth(_ clip: ArrangementClip) -> CGFloat {
